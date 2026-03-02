@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>رحلة العمل الحر | عبدالرحمن سيد</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet"/>
+<style>
+[data-theme="dark"]{--p:#6c63ff;--pd:#4b44cc;--bg:#0f0f1a;--card:#1e1e35;--text:#e8e8f0;--muted:#9090b0;--border:#2e2e50;--nav:rgba(15,15,26,.95)}
+[data-theme="light"]{--p:#6c63ff;--pd:#4b44cc;--bg:#f4f4ff;--card:#ffffff;--text:#1a1a2e;--muted:#666688;--border:#ddddf0;--nav:rgba(244,244,255,.95)}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden;transition:background .3s,color .3s}
+nav{position:fixed;top:0;width:100%;z-index:100;background:var(--nav);backdrop-filter:blur(14px);border-bottom:1px solid var(--border);padding:0 2rem;display:flex;align-items:center;justify-content:space-between;height:64px;transition:background .3s}
+.logo{font-weight:900;color:var(--p);font-size:1.2rem;letter-spacing:2px}
+.nav-links{display:flex;gap:.3rem;list-style:none}
+.nav-links a{color:var(--muted);text-decoration:none;font-size:.85rem;font-weight:600;padding:7px 14px;border-radius:30px;border:1px solid transparent;transition:all .25s;position:relative;overflow:hidden}
+.nav-links a::before{content:'';position:absolute;inset:0;background:var(--p);opacity:0;transition:opacity .25s;border-radius:30px}
+.nav-links a:hover{color:#fff;border-color:var(--p);transform:translateY(-2px);box-shadow:0 4px 15px rgba(108,99,255,.35)}
+.nav-links a:hover::before{opacity:1}
+.nav-links a span{position:relative;z-index:1}
+.nav-right{display:flex;gap:.7rem;align-items:center}
+.theme-btn{background:var(--card);border:1px solid var(--border);color:var(--text);width:38px;height:38px;border-radius:50%;cursor:pointer;font-size:1rem;transition:all .2s;display:flex;align-items:center;justify-content:center}
+.theme-btn:hover{border-color:var(--p);transform:rotate(20deg)}
+.lang-btn{background:var(--card);border:1px solid var(--border);color:var(--text);padding:6px 16px;border-radius:20px;cursor:pointer;font-size:.8rem;font-family:inherit;font-weight:700;transition:all .2s}
+.lang-btn:hover{border-color:var(--p);color:var(--p)}
+#hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:6rem 2rem 4rem;position:relative;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse at 60% 40%,rgba(108,99,255,.18) 0%,transparent 60%),radial-gradient(ellipse at 20% 80%,rgba(255,101,132,.1) 0%,transparent 50%)}
+.hc{position:relative;z-index:1;max-width:720px}
+.badge{display:inline-block;background:rgba(108,99,255,.15);border:1px solid rgba(108,99,255,.4);color:var(--p);padding:6px 20px;border-radius:30px;font-size:.82rem;font-weight:700;margin-bottom:1.5rem}
+.hero-avatar{width:110px;height:110px;border-radius:50%;border:3px solid var(--p);margin:0 auto 1.2rem;overflow:hidden;box-shadow:0 0 35px rgba(108,99,255,.4);display:block;object-fit:cover}
+h1{font-size:clamp(1.8rem,4vw,3rem);font-weight:900;line-height:1.2;margin-bottom:.5rem}
+h1 span{color:var(--p)}
+.sub{font-size:1rem;color:var(--muted);margin-bottom:1rem;font-weight:600}
+.desc{font-size:.92rem;color:var(--muted);line-height:1.9;margin-bottom:1.5rem;max-width:560px;margin-left:auto;margin-right:auto}
+.usp{background:var(--card);border:1px solid var(--border);border-right:4px solid var(--p);border-radius:14px;padding:1rem 1.5rem;margin-bottom:2rem;font-size:.93rem}
+[data-theme="light"] .usp,[lang="en"] .usp{border-right:none;border-left:4px solid var(--p)}
+.usp b{color:var(--p)}
+.btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-bottom:2rem}
+.btn{padding:12px 28px;border-radius:50px;font-weight:700;font-size:.88rem;text-decoration:none;transition:all .25s;display:inline-flex;align-items:center;gap:8px;font-family:inherit;border:none;cursor:pointer}
+.btn-p{background:var(--p);color:#fff}
+.btn-p:hover{background:var(--pd);transform:translateY(-2px);box-shadow:0 8px 25px rgba(108,99,255,.4)}
+.btn-o{background:transparent;border:2px solid var(--border);color:var(--text)}
+.btn-o:hover{border-color:var(--p);color:var(--p);transform:translateY(-2px)}
+.socials{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap}
+.sl{display:flex;align-items:center;gap:7px;background:var(--card);border:1px solid var(--border);padding:8px 15px;border-radius:30px;color:var(--muted);text-decoration:none;font-size:.8rem;font-weight:600;transition:all .2s}
+.sl:hover{border-color:var(--p);color:var(--p);transform:translateY(-2px);box-shadow:0 4px 15px rgba(108,99,255,.2)}
+.sl svg{width:14px;height:14px;fill:currentColor;flex-shrink:0}
+.days{padding:5rem 2rem;max-width:920px;margin:0 auto}
+.sh{text-align:center;margin-bottom:3rem}
+.sh h2{font-size:1.9rem;font-weight:900;margin-bottom:.5rem}
+.sh p{color:var(--muted);font-size:.92rem}
+.card{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:2.5rem;margin-bottom:2rem;position:relative;overflow:hidden;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-5px);box-shadow:0 25px 60px rgba(108,99,255,.18)}
+.card::after{content:'';position:absolute;top:0;right:0;width:180px;height:180px;background:radial-gradient(circle,rgba(108,99,255,.07) 0%,transparent 70%);pointer-events:none}
+.di{font-size:2.8rem;position:absolute;left:2rem;top:1.8rem;opacity:.08}
+.dn{display:inline-flex;align-items:center;background:rgba(108,99,255,.15);border:1px solid rgba(108,99,255,.3);color:var(--p);padding:5px 15px;border-radius:30px;font-size:.8rem;font-weight:700;margin-bottom:1rem}
+.ct{font-size:1.45rem;font-weight:900;margin-bottom:.35rem}
+.ct span{color:var(--p)}
+.cs{color:var(--muted);font-size:.86rem;margin-bottom:1.2rem;font-weight:600}
+.cb{color:var(--muted);line-height:1.9;font-size:.92rem;margin-bottom:1.5rem}
+.cb strong{color:var(--text)}
+.card-img{width:100%;max-height:300px;object-fit:cover;border-radius:12px;margin-bottom:1.5rem;border:1px solid var(--border)}
+.cl{display:inline-flex;align-items:center;gap:8px;background:var(--p);color:#fff;padding:10px 22px;border-radius:30px;text-decoration:none;font-weight:700;font-size:.85rem;transition:all .2s}
+.cl:hover{background:var(--pd);transform:translateY(-2px);box-shadow:0 6px 20px rgba(108,99,255,.35)}
+.tc{display:flex;justify-content:center;margin:-.3rem 0 .7rem}
+.tc::before{content:'';width:2px;height:2.5rem;background:linear-gradient(to bottom,var(--p),transparent)}
+.services-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-bottom:1.5rem}
+.srv-card{background:rgba(108,99,255,.07);border:1px solid rgba(108,99,255,.2);border-radius:14px;overflow:hidden;transition:all .25s;cursor:pointer}
+.srv-card:hover{border-color:var(--p);transform:translateY(-3px);box-shadow:0 10px 30px rgba(108,99,255,.2)}
+.srv-card img{width:100%;height:160px;object-fit:cover}
+.srv-info{padding:.9rem}
+.srv-title{font-size:.85rem;font-weight:700;margin-bottom:.3rem;line-height:1.4;color:var(--text)}
+.srv-price{color:var(--p);font-weight:900;font-size:.9rem}
+/* CONTACT PAGE */
+#contact{padding:5rem 2rem;max-width:800px;margin:0 auto}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-top:2rem}
+.contact-card{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:1.8rem;text-align:center;text-decoration:none;color:var(--text);transition:all .25s;display:flex;flex-direction:column;align-items:center;gap:.8rem}
+.contact-card:hover{border-color:var(--p);transform:translateY(-4px);box-shadow:0 15px 40px rgba(108,99,255,.2)}
+.contact-icon{width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.4rem;background:rgba(108,99,255,.15);border:2px solid rgba(108,99,255,.3)}
+.contact-name{font-weight:700;font-size:.95rem}
+.contact-handle{color:var(--muted);font-size:.82rem}
+.contact-card svg{width:28px;height:28px;fill:currentColor}
+footer{text-align:center;padding:3rem 2rem;border-top:1px solid var(--border);color:var(--muted);font-size:.85rem}
+footer span{color:var(--p)}
+[lang="en"] .ar{display:none}
+[lang="ar"] .en{display:none}
+@media(max-width:640px){
+  .nav-links{display:none}
+  .card{padding:1.5rem}
+  .services-grid{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .di{display:none}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">AR.</div>
+  <ul class="nav-links">
+    <li><a href="#hero"><span class="ar">الرئيسية</span><span class="en">Home</span></a></li>
+    <li><a href="#day1"><span class="ar">اليوم ١</span><span class="en">Day 1</span></a></li>
+    <li><a href="#day2"><span class="ar">اليوم ٢</span><span class="en">Day 2</span></a></li>
+    <li><a href="#day3"><span class="ar">اليوم ٣</span><span class="en">Day 3</span></a></li>
+    <li><a href="#contact"><span class="ar">تواصل معي</span><span class="en">Contact</span></a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="theme-btn" onclick="toggleTheme()" title="تغيير الثيم">🌙</button>
+    <button class="lang-btn" onclick="toggleLang()">EN / عربي</button>
+  </div>
+</nav>
+
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hc">
+    <div class="badge"><span class="ar">🚀 رحلة العمل الحر — التوثيق اليومي</span><span class="en">🚀 Freelance Journey — Daily Log</span></div>
+    <img src="photo.jpeg" alt="عبدالرحمن سيد" class="hero-avatar" onerror="this.outerHTML='<div style=\'width:110px;height:110px;border-radius:50%;border:3px solid #6c63ff;margin:0 auto 1.2rem;display:flex;align-items:center;justify-content:center;font-size:2.5rem;background:var(--card);box-shadow:0 0 35px rgba(108,99,255,.4)\'>👨‍💻</div>'"/>
+    <h1>
+      <span class="ar">عبدالرحمن سيد <span>عبدالرحمن</span></span>
+      <span class="en">Abdelrahman <span>Sayed</span></span>
+    </h1>
+    <p class="sub">
+      <span class="ar">مهندس برمجيات | Full Stack .NET Developer</span>
+      <span class="en">Software Engineer | Full Stack .NET Developer</span>
+    </p>
+    <p class="desc">
+      <span class="ar">طالب الفرقة الرابعة، كلية الحاسبات وتكنولوجيا المعلومات. متخصص في بناء تطبيقات ويب احترافية وسريعة باستخدام ASP.NET Core وأحدث التقنيات.</span>
+      <span class="en">4th-year student, Faculty of Computers & IT. Specialized in building professional, fast web apps using ASP.NET Core and the latest technologies.</span>
+    </p>
+    <div class="usp">
+      <span class="ar">💡 <b>ميزتي التنافسية:</b> مش بس بكتب كود — بساعدك تحوّل فكرتك لتطبيق حقيقي يشتغل بكفاءة، مع التزام كامل بالمواعيد وتنفيذ دقيق يضمن لك أفضل نتيجة.</span>
+      <span class="en">💡 <b>My Edge:</b> I don't just write code — I help you turn your idea into a real, efficient application, with full commitment to deadlines and precise execution.</span>
+    </div>
+    <div class="btns">
+      <a href="https://github.com/AbdelRhmanIT/portfolio-pro" target="_blank" class="btn btn-p">
+        <span class="ar">🎨 تصفح أعمالي</span><span class="en">🎨 View Portfolio</span>
+      </a>
+      <a href="#contact" class="btn btn-o">
+        <span class="ar">📬 تواصل معي</span><span class="en">📬 Contact Me</span>
+      </a>
+    </div>
+    <div class="socials">
+      <a href="https://github.com/AbdelRhmanIT" target="_blank" class="sl">
+        <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.729.083-.729 1.205.084 1.84 1.236 1.84 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.418-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12"/></svg>
+        GitHub
+      </a>
+      <a href="https://www.linkedin.com/in/abdel-rahman-sayed-68523a369" target="_blank" class="sl">
+        <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        LinkedIn
+      </a>
+      <a href="https://khamsat.com/user/abdelrahmansayed12" target="_blank" class="sl">
+        <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+        <span class="ar">خمسات</span><span class="en">Khamsat</span>
+      </a>
+      <a href="https://wa.me/+201103910141" target="_blank" class="sl">
+        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<div class="days">
+  <div class="sh">
+    <h2><span class="ar">📅 توثيق الرحلة</span><span class="en">📅 Journey Log</span></h2>
+    <p><span class="ar">كل يوم خطوة نحو الاحترافية في سوق العمل الرقمي</span><span class="en">Every day is a step toward professionalism in the digital market</span></p>
+  </div>
+
+  <div class="card" id="day1">
+    <div class="di">🚀</div>
+    <div class="dn"><span class="ar">اليوم الأول</span><span class="en">Day 1</span></div>
+    <h2 class="ct"><span class="ar">الانطلاقة <span>🔥</span></span><span class="en">The <span>Launch</span> 🔥</span></h2>
+    <p class="cs"><span class="ar">بناء الهوية المهنية وتحديد الميزة التنافسية</span><span class="en">Building Professional Identity & Competitive Edge</span></p>
+    <p class="cb">
+      <span class="ar">بدأت رحلتي بتحديد <strong>هويتي المهنية</strong> بوضوح — مش مجرد مبرمج، أنا <strong>شريك نجاح</strong>. بنيت USP قوي يفرقني في السوق وحددت جمهوري المستهدف. أنا مطور <strong>Full Stack .NET</strong> متخصص في بناء تطبيقات ويب احترافية — بيرافق العميل من الفكرة للتنفيذ الكامل.</span>
+      <span class="en">Started by clearly defining my <strong>professional identity</strong> — not just a programmer, I'm a <strong>success partner</strong>. Built a strong USP differentiating me in the market. I'm a <strong>Full Stack .NET</strong> developer specialized in professional web apps — accompanying clients from idea to full execution.</span>
+    </p>
+    <a href="https://github.com/AbdelRhmanIT/portfolio-pro" target="_blank" class="cl">
+      <span class="ar">🎨 تصفح البورتفوليو</span><span class="en">🎨 View Portfolio</span>
+    </a>
+  </div>
+
+  <div class="tc"></div>
+
+  <div class="card" id="day2">
+    <div class="di">⭐</div>
+    <div class="dn"><span class="ar">اليوم الثاني</span><span class="en">Day 2</span></div>
+    <h2 class="ct"><span class="ar">التواجد على <span>خمسات</span> وإطلاق الخدمة الأولى</span><span class="en">Joining <span>Khamsat</span> & First Service</span></h2>
+    <p class="cs"><span class="ar">أول خطوة في سوق العمل الحر العربي</span><span class="en">First Step in the Arab Freelance Market</span></p>
+    <img src="5.PNG" alt="Khamsat Profile" class="card-img" onerror="this.style.display='none'"/>
+    <p class="cb">
+      <span class="ar">تم إنشاء الحساب بنجاح على منصة <strong>خمسات</strong> باسم <strong>abdelrahmansayed12</strong> وكتابة نبذة احترافية تعكس مهاراتي كمطور <strong>Full Stack .NET</strong> — وأطلقت أولى خدماتي فوراً.</span>
+      <span class="en">Successfully created a profile on <strong>Khamsat</strong> as <strong>abdelrahmansayed12</strong>, wrote a professional bio reflecting my <strong>Full Stack .NET</strong> skills, and immediately launched my first service.</span>
+    </p>
+    <a href="https://khamsat.com/user/abdelrahmansayed12" target="_blank" class="cl">
+      <span class="ar">⭐ زيارة حسابي على خمسات</span><span class="en">⭐ Visit My Khamsat Profile</span>
+    </a>
+  </div>
+
+  <div class="tc"></div>
+
+  <div class="card" id="day3">
+    <div class="di">📈</div>
+    <div class="dn"><span class="ar">اليوم الثالث</span><span class="en">Day 3</span></div>
+    <h2 class="ct"><span class="ar">تكملة رفع <span>الخدمات</span></span><span class="en">Expanding <span>Services</span></span></h2>
+    <p class="cs"><span class="ar">تنويع الخدمات لاقتناص فرص أكثر</span><span class="en">Diversifying to Capture More Opportunities</span></p>
+    <div class="services-grid">
+      <div class="srv-card" onclick="window.open('https://khamsat.com/user/abdelrahmansayed12','_blank')">
+        <img src="6.PNG" alt="Multi-page Website" onerror="this.style.display='none'"/>
+        <div class="srv-info">
+          <p class="srv-title"><span class="ar">برمجة موقع إلكتروني صغير (Multi-page)</span><span class="en">Small Multi-page Website</span></p>
+          <p class="srv-price">$10.00</p>
+        </div>
+      </div>
+      <div class="srv-card" onclick="window.open('https://khamsat.com/user/abdelrahmansayed12','_blank')">
+        <img src="7.PNG" alt="Product Page" onerror="this.style.display='none'"/>
+        <div class="srv-info">
+          <p class="srv-title"><span class="ar">برمجة واجهة منتج (Product Page) احترافية</span><span class="en">Professional Product Page</span></p>
+          <p class="srv-price">$5.00</p>
+        </div>
+      </div>
+    </div>
+    <p class="cb">
+      <span class="ar">استكملت رفع خدماتي لتغطية احتياجات أكبر شريحة من العملاء. كل خدمة تعكس <strong>قيمة حقيقية</strong> وتبرز تخصصي في حلول <strong>.NET</strong> الاحترافية.</span>
+      <span class="en">Expanded my services to cover more client needs. Each service reflects <strong>real value</strong> and highlights my specialization in professional <strong>.NET</strong> solutions.</span>
+    </p>
+    <a href="https://khamsat.com/user/abdelrahmansayed12" target="_blank" class="cl">
+      <span class="ar">📋 تصفح كل خدماتي</span><span class="en">📋 Browse All Services</span>
+    </a>
+  </div>
+</div>
+
+<!-- CONTACT SECTION -->
+<section id="contact">
+  <div class="sh">
+    <h2><span class="ar">📬 تواصل معي</span><span class="en">📬 Contact Me</span></h2>
+    <p><span class="ar">يسعدني أسمع منك — اختار القناة المناسبة ليك</span><span class="en">I'd love to hear from you — choose your preferred channel</span></p>
+  </div>
+  <div class="contact-grid">
+    <a href="https://wa.me/+201103910141" target="_blank" class="contact-card">
+      <div class="contact-icon">
+        <svg viewBox="0 0 24 24" style="width:28px;height:28px;fill:#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      </div>
+      <div class="contact-name">WhatsApp</div>
+      <div class="contact-handle">+20 110 391 0141</div>
+    </a>
+    <a href="mailto:Abdelrahmansayed636@gmail.com" class="contact-card">
+      <div class="contact-icon" style="background:rgba(234,67,53,.12);border-color:rgba(234,67,53,.3)">
+        <svg viewBox="0 0 24 24" style="width:28px;height:28px;fill:#EA4335"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 010 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg>
+      </div>
+      <div class="contact-name">Email</div>
+      <div class="contact-handle">Abdelrahmansayed636@gmail.com</div>
+    </a>
+    <a href="https://www.linkedin.com/in/abdel-rahman-sayed-68523a369" target="_blank" class="contact-card">
+      <div class="contact-icon" style="background:rgba(0,119,181,.12);border-color:rgba(0,119,181,.3)">
+        <svg viewBox="0 0 24 24" style="width:28px;height:28px;fill:#0077B5"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+      </div>
+      <div class="contact-name">LinkedIn</div>
+      <div class="contact-handle">abdel-rahman-sayed</div>
+    </a>
+    <a href="https://github.com/AbdelRhmanIT" target="_blank" class="contact-card">
+      <div class="contact-icon">
+        <svg viewBox="0 0 24 24" style="width:28px;height:28px;fill:currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.729.083-.729 1.205.084 1.84 1.236 1.84 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.418-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12"/></svg>
+      </div>
+      <div class="contact-name">GitHub</div>
+      <div class="contact-handle">AbdelRhmanIT</div>
+    </a>
+    <a href="https://khamsat.com/user/abdelrahmansayed12" target="_blank" class="contact-card" style="grid-column:span 2">
+      <div class="contact-icon" style="background:rgba(76,175,80,.12);border-color:rgba(76,175,80,.3)">
+        <svg viewBox="0 0 24 24" style="width:28px;height:28px;fill:#4CAF50"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+      </div>
+      <div class="contact-name"><span class="ar">خمسات</span><span class="en">Khamsat</span></div>
+      <div class="contact-handle">abdelrahmansayed12</div>
+    </a>
+  </div>
+</section>
+
+<footer>
+  <p><span class="ar">صُنع بـ ❤️ بواسطة <span>عبدالرحمن سيد عبدالرحمن</span> — مطور Full Stack .NET</span><span class="en">Made with ❤️ by <span>Abdelrahman Sayed Abdelrahman</span> — Full Stack .NET Developer</span></p>
+  <p style="margin-top:.5rem;font-size:.75rem;opacity:.4">2025</p>
+</footer>
+
+<script>
+let lang='ar', theme='dark';
+function toggleLang(){
+  lang=lang==='ar'?'en':'ar';
+  document.documentElement.setAttribute('lang',lang);
+  document.documentElement.setAttribute('dir',lang==='ar'?'rtl':'ltr');
+}
+function toggleTheme(){
+  theme=theme==='dark'?'light':'dark';
+  document.documentElement.setAttribute('data-theme',theme);
+  document.querySelector('.theme-btn').textContent=theme==='dark'?'🌙':'☀️';
+}
+</script>
+</body>
+</html>
